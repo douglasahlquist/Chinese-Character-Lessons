@@ -1,0 +1,78 @@
+{
+  "title": "Chinese Writing Lessons",
+  "lessonCount": 8,
+  "lessons": [
+    {
+      "lesson": 1,
+      "file": "Lessons/lesson_1.json",
+      "title": "Lesson 1",
+      "range": "1-25",
+      "startCharacter": "的",
+      "endCharacter": "时",
+      "count": 25
+    },
+    {
+      "lesson": 2,
+      "file": "Lessons/lesson_2.json",
+      "title": "Lesson 2",
+      "range": "26-50",
+      "startCharacter": "要",
+      "endCharacter": "里",
+      "count": 25
+    },
+    {
+      "lesson": 3,
+      "file": "Lessons/lesson_3.json",
+      "title": "Lesson 3",
+      "range": "51-75",
+      "startCharacter": "用",
+      "endCharacter": "起",
+      "count": 25
+    },
+    {
+      "lesson": 4,
+      "file": "Lessons/lesson_4.json",
+      "title": "Lesson 4",
+      "range": "76-100",
+      "startCharacter": "看",
+      "endCharacter": "实",
+      "count": 25
+    },
+    {
+      "lesson": 5,
+      "file": "Lessons/lesson_5.json",
+      "title": "Lesson 5",
+      "range": "101-125",
+      "startCharacter": "日",
+      "endCharacter": "三",
+      "count": 25
+    },
+    {
+      "lesson": 6,
+      "file": "Lessons/lesson_6.json",
+      "title": "Lesson 6",
+      "range": "126-150",
+      "startCharacter": "又",
+      "endCharacter": "政",
+      "count": 25
+    },
+    {
+      "lesson": 7,
+      "file": "Lessons/lesson_7.json",
+      "title": "Lesson 7",
+      "range": "151-175",
+      "startCharacter": "美",
+      "endCharacter": "内",
+      "count": 25
+    },
+    {
+      "lesson": 8,
+      "file": "Lessons/lesson_8.json",
+      "title": "Lesson 8",
+      "range": "176-200",
+      "startCharacter": "信",
+      "endCharacter": "员",
+      "count": 25
+    }
+  ]
+}
